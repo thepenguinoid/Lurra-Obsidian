@@ -97,7 +97,7 @@
     })
     document.getElementById("search_string").addEventListener("input", function(event) {
             setTimeout( () =>run_search('search_string', 'hard_search'), 100 );
-    });
+    }); 
     document.getElementById("hard_search").addEventListener("click", function(event) {
             setTimeout( () =>run_search('search_string', 'hard_search'), 100 );
     });
@@ -106,7 +106,7 @@
         if((e.key=='Escape'||e.key=='Esc'||e.keyCode==27)){
             toggle_id('search-master-div');
             return false;
-        }
+        } 
     }, true);
 
     function click_list_link(element){
@@ -122,7 +122,7 @@
                     ≡
             </div>
             <div id="navbar" class="navbar requires_js">
-
+                    
                     <div class="icon-tray">
                             <div id="theme-button" class="theme-button requires_js" title="Change theme" onclick="toggle_theme_popup(this)">
     T
@@ -165,7 +165,7 @@
                     // get input field and temporarily disable it
                     let ss = document.getElementById('search_string');
                     ss.value = 'Seach data initializing...';
-                    ss.readOnly = true;
+                    ss.readOnly = true; 
 
                     // load search data if not yet done so
                     setTimeout(function(){
@@ -173,7 +173,7 @@
 
                         // clear input and put focus on it so that we can start typing immediately
                         ss.value = '';
-                        ss.readOnly = false;
+                        ss.readOnly = false; 
                         ss.focus()
                         ss.select()
                     }, 100);
@@ -195,7 +195,7 @@
             <img src = "/Lurra-Obsidian/obs.html/static/hashtag.svg" alt="RSS Feed link" style="width: 24px; margin-left: -2px; margin-top: -2px;"/>
     </a>
 </div>
-
+                            
                     </div>
                     <div style="display: flex; flex-direction:column">
                         <div id="left_pane_toggle_nav" class="left_pane_toggle_nav">Toggle Directory Tree Pane</div>
@@ -209,22 +209,60 @@
     <select name="theme" id="theme" onchange="set_theme(this.value)">
       <option value="obs-light" selected="selected">obsidian-light</option>
       <option value="obs-dark">obsidian-dark</option>
-    </select>
+    </select> 
 </div>
 </div>
                 <div class="flex_row">
                         <div id="left_pane" class="left_pane active">
     <div id="left_pane_fold_header" class="left_pane_fold_header fold_header">x</div>
     <div id="left_pane_content" class="left_pane_content">
-            <div id="dirtree"><ul class="dir-list">
-	<li><div class="file-icon"></div><a class="active current_page_dirtree" href="/Lurra-Obsidian/index.html"  >Home</a></li>
+            <div id="dirtree"><button id="folder-1" class="dir-button " onclick="toggle_dir(this.id)"><div class="file-icon"></div>Characters and NPCs</button>
+<div id="folder-container-1" class="dir-container requires_js " path="/Lurra-Obsidian/Characters and NPCs">
+	<ul class="dir-list">
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Characters and NPCs/Aki.html"  >Aki</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Characters and NPCs/Andira.html"  >Andira</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Characters and NPCs/Ashes.html"  >Ashes</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Characters and NPCs/Brother Istvan.html"  >Brother Istvan</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Characters and NPCs/Captain Akra.html"  >Captain Akra</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Characters and NPCs/Csilla.html"  >Csilla</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Characters and NPCs/Etheldryde.html"  >Etheldryde</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Characters and NPCs/Gundren Rockseeker.html"  >Gundren Rockseeker</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Characters and NPCs/Penorin Oakencrown.html"  >Penorin Oakencrown</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Characters and NPCs/Ranger.html"  >Ranger</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Characters and NPCs/Sarel Bankdown.html"  >Sarel Bankdown</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Characters and NPCs/The Cat.html"  >The Cat</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Characters and NPCs/Zorodall Rockseeker.html"  >Zorodall Rockseeker</a></li>
+	</ul>
+</div>
+<button id="folder-2" class="dir-button " onclick="toggle_dir(this.id)"><div class="file-icon"></div>Locations</button>
+<div id="folder-container-2" class="dir-container requires_js " path="/Lurra-Obsidian/Locations">
+	<ul class="dir-list">
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Locations/Blasingdell.html"  >Blasingdell</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Locations/Goblin Cave.html"  >Goblin Cave</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Locations/Stonepoint.html"  >Stonepoint</a></li>
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Locations/The Pine Barren.html"  >The Pine Barren</a></li>
+	</ul>
+</div>
+<button id="folder-3" class="dir-button " onclick="toggle_dir(this.id)"><div class="file-icon"></div>Ongoing Quests</button>
+<div id="folder-container-3" class="dir-container requires_js " path="/Lurra-Obsidian/Ongoing Quests">
+	<ul class="dir-list">
+		<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Ongoing Quests/The Beast of Blasingdell.html"  >The Beast of Blasingdell</a></li>
+	</ul>
+</div>
+<ul class="dir-list">
+	<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Campaign Introduction.html"  >Campaign Introduction</a></li>
+	<li><div class="file-icon"></div><a class="" href="/Lurra-Obsidian/Resources.html"  >Resources</a></li>
+	<li><div class="file-icon"></div><a class="active current_page_dirtree" href="/Lurra-Obsidian/index.html"  >index</a></li>
 </ul>
 </div>
     </div>
 </div>
                         <div class="container">
-                                <div class="content"><h1 id="index">Index!</h1>
-<p>This is the welcome page.</p></div>
+                                <div class="content"><h1 id="welcome-to-lurra">Welcome to Lurra!</h1>
+<p>Hello Adventurers! This website has been set up as a resource for you throughout our campaign. You can click links to pages and browse using the directory on the left. If you're looking for a place to start, check out the party's <a href="/Lurra-Obsidian/Ongoing%20Quests/The%20Beast%20of%20Blasingdell.html">current quest</a>.   </p>
+<p>Don't be surprised to find some pages blank or otherwise sparse, inconsistent style and linking, and errors or omissions here and there--this site is a constant work in progress, which my fellow neurotics will recognize as requiring ongoing editing and frequent shuffling. Generally, I will try to keep the site up-to-date with information <em>that the party has learned</em>. I may also sneak in some background stuff that is mostly for flavor and likely won't influence the campaign.   </p>
+<p>If you have an requests or recommendations for information to be added, please let me know! If you have any notes that you would like to make public to the party (and which I will refrain from reading if so desired), or if you have character backstory you would like posted, also let me know!    </p>
+<p>Many thanks and much love to Kyle and Dave for teaching me all of this and letting me steal their code.</p></div>
 <div class="note-footer">
 <div class="backlinks" style="display:none"></div>
 
@@ -234,17 +272,17 @@
 
 </div>
 <div class="graph requires_js ">
-    <div id="A148211685894350711567829970356092748388{level}" class="graph_div"></div>
+    <div id="A201395604147540983527509955164245221896{level}" class="graph_div"></div>
 
-    <div class="graph-instructions" id="D148211685894350711567829970356092748388{level}">
+    <div class="graph-instructions" id="D201395604147540983527509955164245221896{level}">
         Left-click: follow link, Right-click: select node, Scroll: zoom
     </div>
-
+    
     <div class="graph-button-row" style="display:flex;">
-        <button class="graph_button graph_show_button" id="B148211685894350711567829970356092748388{level}" level="{level}" note_temp_id="148211685894350711567829970356092748388" onclick="window.ObsHtmlGraph.run(this, '148211685894350711567829970356092748388', 'index');">
+        <button class="graph_button graph_show_button" id="B201395604147540983527509955164245221896{level}" level="{level}" note_temp_id="201395604147540983527509955164245221896" onclick="window.ObsHtmlGraph.run(this, '201395604147540983527509955164245221896', 'index');">
             Show Graph
         </button>
-        <button class="graph_button graph_type_button" id="C148211685894350711567829970356092748388{level}" style="flex:1" onclick="window.ObsHtmlGraph.switch_graph_type(this);">
+        <button class="graph_button graph_type_button" id="C201395604147540983527509955164245221896{level}" style="flex:1" onclick="window.ObsHtmlGraph.switch_graph_type(this);">
             2D
         </button>
     </div>
@@ -269,7 +307,7 @@
                         <div id="right_pane" class="right_pane active">
     <div id="right_pane_fold_header" class="right_pane_fold_header fold_header">x</div>
     <div id="right_pane_content" class="right_pane_content">
-
+            
     </div>
 </div>
                 </div>
@@ -278,7 +316,7 @@
         <script>
                 function handle_toggle_side_bar(e){
                         let header;
-                        let pane;
+                        let pane; 
                         let target = e.target
 
                         // switch out the navbar button click for a header click
@@ -383,8 +421,8 @@
                         set_correct_header_symbol(header);
                         header.addEventListener('click', handle_toggle_side_bar);
                 }
-
-
+                
+                
                 set_pane_folding_start()
                 init_pane_folding(document.getElementById('left_pane_fold_header'));
                 init_pane_folding(document.getElementById('right_pane_fold_header'));
@@ -395,7 +433,7 @@
 
         <script src="/Lurra-Obsidian/obs.html/static/load_dirtree_footer.js" type="text/javascript"></script>
 
-
+        
 
 
 
