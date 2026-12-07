@@ -1,0 +1,15 @@
+# Campaign Introduction
+
+This adventure takes place on a great continent known to its inhabitants as Lurra. “Lurra,” as a word, is old—its language of origin is completely unknown to the many species that inhabit its lands and seas.
+
+To the commoner, “Lurra” is the farmland they work, the mines they dig, the towns they live in, and the drinks they share after long days of work; but, it is also the tensions with the ruling class and idle rich, the myths of great beasts and the destruction they wreak, and the nightly fear of what lies beyond the torchlight.
+
+To the adventurer, “Lurra” is the long, winding roads from city centers to distant outposts, the forests, mountains, and ruins of the Great Beyond, and the equal promises of death and glory behind every job; but, it also the bite of steel winds through rain-soaked tunics far from home, the hunger of weeks or months without work, and the pain of sudden goodbyes forever unspoken.
+
+And to the many Gods of its pantheon, “Lurra” is the object of obsessive attention, a playground where divine rewards are given to personal favorites and scores are settled by mortal proxy; but, is also just one thread in the great Weave of the cosmos, where any prayer is just as likely to fall on an indifferent ear.
+
+Beyond its name, there is much about Lurra that is old. But these days, the stories told in Lurra are not about the old. They are not about ancient peoples and their lost treasures, stale empires that persevere while they rot from the inside, or past calamities whose lessons we must always heed. No, these days, the eyes of Lurrans are fixed forward. The farmer marvels at how safe and peaceful her daily life has become, and plans the next expansion of her home; the merchant wonders what untouched place will be the next source of untold riches; ambitious leaders look at their old, worn maps and circle riverbanks and hilltops to found new settlements; parents realize with great relief that their children’s lives will be better than theirs, and the children themselves dream of endless possibilities. In short, it is a time of optimism and hope, of growth and progress, of civilizational extroversion.
+
+One of the driving factors of this new age has been the rise of the League of Elredd, a confederation-turned-empire of wealthy coastal trade cities whose reach creeps inexorably inwards along the continent’s rivers and highways. The League offers its ever-growing membership a simple tradeoff: the member gets safety and prosperity, and the League gets a cut of the newfound riches. The League’s wealth combined with its promises of autonomy and noninterference have obviated the need for military force, as town after town has joined eagerly… so far, at least.
+
+But as the League grows, and as its subjects acclimate to their newer, richer lives, a great hunger grows within the machine. And so, as caution is overpowered by optimism, borders push outwards into lands unknown, closing the gaps between the League and its unmet neighbors, and drawing powerful eyes towards its riches.

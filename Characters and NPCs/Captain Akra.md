@@ -1,0 +1,9 @@
+# Captain Akra (she/her)
+
+Captain Akra is an older, black-scaled Dragonborn woman. She is the captain of the [[Blasingdell]] town guard, a position she was clearly chosen for based on the position's relative lack of danger. Captain Akra is normally found in a small office at the entrance of town where she registers incoming travelers. She is also responsible for paying out funds from the [[Zorodall Rockseeker|Relocation Committee]] and various standing bounties. 
+
+Shortly after the party arrived in [[Blasingdell]], Captain Akra was dropped into an unprecedented situation for the town when a body was discovered by huntsmen in the woods near the trail leading to town. Captain Akra has since been responsible for organizing the response and implementing appropriate measures.
+
+Captain Akra was initially dismayed that the party left the [[Goblin Cave|goblin threat]] without properly dealing with it, but warmed up to the party after they aptly handled the problem. When the party returned from that mission, it was Captain Akra who greeted them along the road and led them to another body on the edge of town. Captain Akra also gathered the party when [[The Beast of Blasingdell|the third body]] was found, and has enlisted the party to help investigate.
+
+Captain Akra has been supportive of the party's investigation into [[The Beast of Blasingdell|the deaths in Blasingdell]]. The party has spotted [[Aki]] leaving Captain Akra's house in the middle of the night, and Captain Akra confirmed that she has shared some details of the investigation with [[Aki]] since they are a trusted town leader.
